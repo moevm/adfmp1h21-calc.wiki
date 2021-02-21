@@ -1,4 +1,4 @@
-![Макет](https://github.com/moevm/adfmp1h21-calc/Layout.png)
+![Макет](https://github.com/moevm/adfmp1h21-calc/blob/main/Layout.png)
 
 #          Сценарии использования (Use case)
 ## 1. Сценарий использования – «Начало работы»
