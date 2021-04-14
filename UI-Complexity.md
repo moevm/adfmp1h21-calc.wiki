@@ -168,4 +168,4 @@
 |---|---|---|---|---|---|---|---|---|
 |2|0|0|0|0|0|0|0|2|
 
-![Просмотр статистики. Тренировка](https://github.com/moevm/adfmp1h21-calc/blob/main/Complexity_UI/learning.png)
+![Просмотр статистики. Тренировка](https://github.com/moevm/adfmp1h21-calc/blob/main/Complexity_UI/statistics.png)
