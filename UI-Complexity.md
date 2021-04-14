@@ -101,7 +101,7 @@
 
 ## Оценка сложности ближайшего аналога приложения
 
-Ближайший аналог разработанного приложения - приложение ![Математика: устный счет](https://play.google.com/store/apps/details?id=com.astepanov.mobile.mindmathtricks&hl=ru&gl=US).
+Ближайший аналог разработанного приложения - приложение [Математика: устный счет](https://play.google.com/store/apps/details?id=com.astepanov.mobile.mindmathtricks&hl=ru&gl=US).
 
 ### Таблица суммарного количества действий
 
